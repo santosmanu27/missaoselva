@@ -1,0 +1,14 @@
+{
+    "rm": 30,
+    "recursos": {
+        "energia": 15,
+        "agua": 2.25,
+        "combustivel": 2.4
+    },
+    "fase": {
+        "nome": "Montanha",
+        "distancia": 42,
+        "altitude": 1800,
+        "dificuldade": 4
+    }
+}

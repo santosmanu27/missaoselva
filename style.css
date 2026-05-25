@@ -1,0 +1,161 @@
+/* --- RESET & BASE --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+ 
+/* --- CONTAINER --- */
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 0 16px 50px;
+}
+ 
+/* --- TÍTULOS --- */
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+ 
+h3 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #555;
+}
+ 
+/* --- FORMULÁRIO --- */
+form {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+ 
+label {
+    font-size: 0.9rem;
+    color: #555;
+}
+ 
+input[type="number"] {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    padding: 8px 12px;
+    outline: none;
+}
+ 
+input[type="number"]:focus {
+    border-color: #4a90d9;
+}
+ 
+button[type="submit"] {
+    background-color: #4a90d9;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    padding: 10px;
+    cursor: pointer;
+}
+ 
+button[type="submit"]:hover {
+    background-color: #357abd;
+}
+ 
+/* --- PAINÉIS DE RESULTADO --- */
+.resultado {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+ 
+.resultado p {
+    font-size: 0.95rem;
+    padding: 5px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+ 
+.resultado p:last-child {
+    border-bottom: none;
+}
+ 
+.resultado-montanha {
+    border-left: 4px solid #4a90d9;
+}
+ 
+/* --- ALERTAS --- */
+.alerta-container {
+    margin-top: 14px;
+    background: #fff8f0;
+    border: 1px solid #f5c07a;
+    border-radius: 4px;
+    padding: 12px 16px;
+}
+ 
+.alerta-container strong {
+    display: block;
+    font-size: 0.85rem;
+    color: #b36200;
+    margin-bottom: 6px;
+}
+ 
+.alerta-container ul {
+    list-style: disc;
+    padding-left: 18px;
+}
+ 
+.alerta-container ul li {
+    font-size: 0.9rem;
+    color: #b36200;
+}
+ 
+/* --- BOTÃO VOLTAR --- */
+.btn-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+ 
+.btn-novo-rm {
+    display: inline-block;
+    background: #fff;
+    border: 1px solid #4a90d9;
+    border-radius: 4px;
+    color: #4a90d9;
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding: 8px 18px;
+}
+ 
+.btn-novo-rm:hover {
+    background: #4a90d9;
+    color: #fff;
+}
+ 
+/* --- RESPONSIVO --- */
+@media (max-width: 560px) {
+    .container {
+        margin: 24px auto;
+    }
+ 
+    form, .resultado {
+        padding: 16px;
+    }
+}
+ 
