@@ -1,9 +1,9 @@
 {
-    "rm": 30,
+    "rm": 3187,
     "recursos": {
-        "energia": 15,
-        "agua": 2.25,
-        "combustivel": 2.4
+        "energia": 1594,
+        "agua": 239.1,
+        "combustivel": 255.04
     },
     "fase": {
         "nome": "Montanha",

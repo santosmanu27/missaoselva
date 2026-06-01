@@ -1,5 +1,34 @@
-
-RM: 30 | Status: MISSÃO FALHOU | Energia: 0 | Água: 0
-RM: 30 | Status: MISSÃO FALHOU | Energia: 0 | Água: 0
-RM: 30 | Status: MISSÃO FALHOU | Energia: 0 | Água: 0
-RM: 30 | Status: MISSÃO FALHOU | Energia: 0 | Água: 0
+RM: 3180 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1254 | Água: 112.5
+RM: 3174 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1251 | Água: 112.05
+RM: 50 | Status: MISSÃO FALHOU | Energia: 0 | Água: 0
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3190 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1259 | Água: 113.25
+RM: 3174 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1251 | Água: 112.05
+RM: 3174 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1251 | Água: 112.05
+RM: 3187 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1258 | Água: 113.1
+RM: 3187 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1258 | Água: 113.1
+RM: 3187 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1258 | Água: 113.1
+RM: 3187 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1258 | Água: 113.1
+RM: 3187 | Status: MISSÃO CONCLUÍDA COM SUCESSO | Energia: 1258 | Água: 113.1

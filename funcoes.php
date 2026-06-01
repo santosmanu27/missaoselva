@@ -72,6 +72,9 @@ function processarFaseMontanha($dadosJson) {
     // Devolve os resultados finais mastigados
     return [
         'status' => $status,
+        'energia_montanha' => round($gastoEnergia),
+        'agua_montanha' => round($gastoAgua),
+        'combustivel_montanha' => round($gastoCombustivel),
         'energia_final' => round($energiaFinal, 2),
         'agua_final' => round($aguaFinal, 2),
         'combustivel_final' => round($combustivelFinal, 2),

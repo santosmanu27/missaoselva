@@ -45,18 +45,27 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !empty($_POST['rm'])) {
 
             <div class="resultado">
                 <h3>1. Recursos Iniciais:</h3>
-                <p>Energia: <?= $resultadoCalculo['recursos']['energia'] ?></p>
-                <p>Água: <?= $resultadoCalculo['recursos']['agua'] ?></p>
-                <p>Combustível: <?= $resultadoCalculo['recursos']['combustivel'] ?></p>
+                <p>Energia: <?= round($resultadoCalculo['recursos']['energia'],0) ?></p>
+                <p>Água: <?= round($resultadoCalculo['recursos']['agua'],0) ?></p>
+                <p>Combustível: <?= round($resultadoCalculo['recursos']['combustivel'],0) ?></p>
+            </div>
+            
+            <div class="resultado">
+                <h3>2. Recursos Gastos na montanha:</h3>
+                <p>Energia: <?= $resultadoFase['energia_montanha'] ?></p>
+                <p>Água: <?= $resultadoFase['agua_montanha'] ?></p>
+                <p>Combustível: <?= $resultadoFase['combustivel_montanha'] ?></p>
             </div>
 
+
+
             <div class="resultado resultado-montanha">
-                <h3>2. Resultado da Fase Montanha:</h3>
+                <h3>3. Resultado da Fase Montanha:</h3>
                 <p>Cenário: <?= $resultadoCalculo['fase']['nome'] ?></p>
                 <p><strong>Status: <?= $resultadoFase['status'] ?></strong></p>
                 <p>Energia Restante: <?= $resultadoFase['energia_final'] ?></p>
-                <p>Água Restante: <?= $resultadoFase['agua_final'] ?></p>
-                <p>Combustível Restante: <?= $resultadoFase['combustivel_final'] ?></p>
+                <p>Água Restante: <?= round($resultadoFase['agua_final'],0) ?></p>
+                <p>Combustível Restante: <?= round($resultadoFase['combustivel_final'],0) ?></p>
 
                 <?php if (!empty($resultadoFase['alertas'])): ?>
                     <div class="alerta-container">
